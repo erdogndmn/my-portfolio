@@ -12,22 +12,24 @@ const links = {
 
 const content = {
   tr: {
-    nav: ["Hakkımda", "Projeler", "Yetenekler", "Deneyim", "İletişim"],
-    badge: "Grafik Tasarım ve Dijital Süreçler",
+    nav: ["Hakkımda", "Projeler", "Yetenekler", "Deneyim", "İletişim", "Yapay Zekâ"],
+    badge:
+      "Grafik Tasarım ve Dijital Süreçler",
     name: "Halit Erdoğan Duman",
     titleLine:
-      "Grafik Tasarım • Dijital Baskı • WordPress • Temel Web Teknolojileri",
+      "Grafik Tasarım | Teknoloji | Otomasyon",
     heroDesc:
-      "Grafik tasarım ve dijital baskı alanında çalışıyorum. Satış, müşteri ilişkileri ve dijital içerik yönetimi deneyimim de bulunuyor. Bilgisayar Programcılığı eğitimime devam ederken temel web teknolojileri üzerine kendimi geliştiriyorum.",
+      "Grafik tasarım ve dijital baskı alanında çalışıyor, iş süreçlerini teknolojiyle geliştirmeye odaklanıyorum. Bilgisayar Programcılığı eğitimime devam ediyorum.",
     ctaSecondary: "LinkedIn",
     ctaTertiary: "GitHub",
 
     quick: {
       location: "İstanbul",
-      openTo: "Grafik tasarım, dijital süreçler ve teknik destek rollerine açık",
+      openTo: "Yeni projelere ve profesyonel iş birliklerine açık",
     },
 
     sections: {
+      ai: { title: "Yapay Zekâ ve Otomasyon", subtitle: "Teknolojiyi günlük işlere uygulama" },
       about: { title: "Hakkımda", subtitle: "Profesyonel profil" },
       highlights: { title: "Öne Çıkanlar", subtitle: "Güçlü yönlerim" },
       projects: { title: "Projeler", subtitle: "Dijital ve teknik çalışmalar" },
@@ -39,75 +41,77 @@ const content = {
     },
 
     aboutText:
-      "İnşaat ve gergi tavan sektöründe faaliyet gösteren bir firmada grafik tasarım ve baskıya hazırlık işleriyle ilgileniyorum. CorelDRAW ile müşteri ölçülerine uygun tasarımlar hazırlıyor, görselleri düzenliyor ve üretime uygun hale getiriyorum. Daha önce satış, mağaza operasyonları ve dijital içerik yönetimi alanlarında çalıştım. Yapay zekâ desteğiyle küçük web uygulamaları ve iş süreçlerini kolaylaştırabilecek otomasyonlar üzerinde denemeler yapıyorum.",
+      "Hızlı öğrenen, araştırmacı ve çözüm odaklı bir profesyonelim. Grafik tasarım, dijital üretim ve operasyonel süreçlerde edindiğim deneyimi teknolojiyle birleştirerek, yapay zekâ ve otomasyon destekli çözümlerle iş süreçlerini iyileştiriyor ve verimliliği artırıyorum. Yeniliklere açık, sorumluluk alan ve sürekli gelişimi benimseyen bir çalışma anlayışına sahibim.",
 
     highlights: [
-      "Satış, müşteri ilişkileri ve mağaza operasyonları deneyimi",
-      "WordPress, içerik yönetimi ve temel SEO bilgisi",
-      "Temel web teknolojileri ve GitHub kullanımı",
-      "CorelDRAW ile grafik tasarım ve baskıya hazırlık",
-      "Adobe Illustrator ve temel AutoCAD bilgisi",
-      "Yoğun tempoda problem çözme ve ekip koordinasyonu",
-      "Yeni sistemlere ve teknik süreçlere hızlı adaptasyon",
+      "Yeni programları ve sistemleri hızlı öğrenme",
+      "Araştırarak ve uygulayarak öğrenme",
+      "Müşteri ihtiyaçlarını anlama ve pratik çözümler geliştirme",
+      "Grafik tasarım ve CMYK baskıya hazırlık",
+      "İş akışlarını iyileştirme ve tekrarlanan işlemleri azaltma",
+    ],
+
+    aiIntro: "Yapay zekâyı görsel üretimden teknik sorun çözmeye kadar çeşitli işlerde destek aracı olarak kullanıyorum. Uygulama ve makro çalışmalarında yapay zekâ desteğiyle ilerliyor, sonuçları test edip iş akışlarıma uyarlıyorum.",
+    aiSkills: [
+      "Görsel oluşturma, düzenleme ve iyileştirme",
+      "Araştırma ve bilgileri doğrulama",
+      "Teknik sorunları inceleme ve çözüm geliştirme",
+      "Yapay zekâ desteğiyle uygulama ve makro geliştirme; test etme ve düzenleme",
+      "İş süreçlerini otomatikleştirme, fikir geliştirme, veri analizi ve raporlama",
     ],
 
     projects: [
       {
-        title: "Personal Portfolio Website",
-        description:
-          "Kişisel bilgileri, bağlantıları, yetenekleri ve projeleri tek sayfada sunan responsive portföy web sitesi.",
-        stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-        live: links.portfolio,
-        repo: "https://github.com/erdogndmn/my-portfolio",
-      },
-      {
-        title: "Digital Content & Website Management",
-        description:
-          "WordPress tabanlı web sitelerinde içerik güncelleme, görsel düzenleme, sayfa yönetimi ve SEO uyumlu içerik düzenleme çalışmaları.",
-        stack: ["WordPress", "SEO", "Content Management"],
+        title: "CorelDRAW Otomatik Ölçülendirme Aracı",
+        description: "Seçilen tasarımların ölçülerini otomatik olarak oluşturan makro. Manuel ölçülendirme adımlarını azaltmak ve baskı öncesi hazırlığı hızlandırmak için günlük iş akışımda kullanıyorum.",
+        stack: [
+          "CorelDRAW",
+          "Makro",
+          "AI destekli geliştirme",
+          "Aktif kullanım",
+        ],
         live: "",
         repo: "",
       },
       {
-        title: "Minecraft Server Config Generator",
-        description:
-          "Minecraft sunucuları için özelleştirilebilir server.properties dosyası oluşturan interaktif web aracı.",
-        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-        live: "https://minecraft-server-config-generator.vercel.app",
-        repo: "https://github.com/erdogndmn/minecraft-server-config-generator",
+        title: "CorelDRAW Otomatik Etiketleme Aracı",
+        description: "Tasarımlara iş adı ve ölçü etiketi ekleme işlemini kolaylaştıran makro. Tekrarlanan etiketleme işlemlerini azaltmak ve dosyaları daha düzenli hazırlamak için aktif olarak kullanıyorum.",
+        stack: [
+          "CorelDRAW",
+          "Makro",
+          "AI destekli geliştirme",
+          "Aktif kullanım",
+        ],
+        live: "",
+        repo: "",
       },
     ],
 
     skills: {
       professional: [
-        "Grafik Tasarım",
-        "Baskıya Hazırlık",
-        "CMYK Baskı Süreçleri",
-        "Müşteri İlişkileri",
-        "Satış Operasyonları",
-        "Stok ve Ürün Takibi",
-        "Problem Çözme",
-        "Takım Çalışması",
-        "Operasyonel Süreç Takibi",
-        "Hızlı Adaptasyon",
+        "Grafik tasarım ve dijital baskı",
+        "CMYK baskıya hazırlık",
+        "Operasyonel süreç ve sipariş takibi",
+        "Üretim koordinasyonu",
+        "Müşteri onay ve dosya yönetimi",
+        "Teknik problem çözme",
+        "İş süreçlerini iyileştirme",
       ],
-      web: [
-        "HTML ve CSS (temel)",
-        "JavaScript (öğrenme aşamasında)",
-        "React / Next.js (proje düzeyinde, AI destekli)",
-        "TypeScript (öğrenme aşamasında)",
-        "WordPress",
-        "Temel SEO",
+      advanced: [
+        "CorelDRAW",
       ],
-      tools: [
+      intermediate: [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
         "Microsoft Excel",
         "Microsoft Word",
+        "Visual Studio Code",
+      ],
+      basic: [
+        "AutoCAD",
         "Microsoft PowerPoint",
-        "CorelDRAW",
-        "Adobe Illustrator",
-        "AutoCAD Temel",
-        "Git",
-        "GitHub",
+        "WordPress",
+        "Git / GitHub",
       ],
     },
 
@@ -117,10 +121,11 @@ const content = {
         company: "İnşaat ve Gergi Tavan Firması",
         date: "09/2026 – Devam Ediyor",
         bullets: [
-          "CorelDRAW ile gergi tavan, duvar kâğıdı ve baskı görsellerinin hazırlanması",
-          "Müşteri ölçülerine göre tasarım ve görsel düzenlemeleri",
-          "Vektörel çizim, logo düzenleme ve baskıya hazırlık",
-          "CMYK baskı süreçlerine uygun dosyaların hazırlanması",
+          "CorelDRAW ile gergi tavan, duvar kâğıdı ve diğer dijital baskı görsellerinin ölçüye uygun hazırlanması",
+          "Vektörel çizim, görsel iyileştirme ve CMYK baskıya hazırlık; baskı öncesi teknik kontroller",
+          "Sipariş takibi, müşteri onay süreçleri ve üretim ekibiyle koordinasyon",
+          "Dosya ve arşiv yönetimi, bilgisayar ve yazılım sorunlarının çözümüne destek",
+          "Yapay zekâ destekli görsel iyileştirme ve günlük iş akışını kolaylaştıran CorelDRAW otomasyonlarının geliştirilmesi ve kullanımı",
         ],
       },
       {
@@ -128,11 +133,7 @@ const content = {
         company: "Perakende Market Zinciri",
         date: "01/2026 – 05/2026",
         bullets: [
-          "Müşteri ilişkileri ve satış süreçlerinde aktif görev alma",
-          "Ürün yerleşimi ve stok düzeninin sağlanması",
-          "Kasiyer işlemleri ve ödeme sistemlerinin kullanılması",
-          "Mağaza operasyonlarının günlük işleyişine destek verilmesi",
-          "Müşteri memnuniyeti odaklı hizmet sunulması",
+          "Müşteri ilişkileri, satış, kasa işlemleri ve stok düzenine destek.",
         ],
       },
       {
@@ -140,11 +141,7 @@ const content = {
         company: "Yiyecek ve İçecek İşletmesi",
         date: "12/2025 – 01/2026",
         bullets: [
-          "Günlük mağaza operasyonlarının yönetimi",
-          "POS ve ödeme sistemlerinin kullanımı",
-          "Stok kontrolü ve ürün takibi",
-          "Müşteri memnuniyetinin sağlanması",
-          "Ekip koordinasyonuna destek verilmesi",
+          "Günlük mağaza operasyonları, kasa ve POS işlemleri, stok takibi ve ekip koordinasyonu.",
         ],
       },
       {
@@ -152,11 +149,7 @@ const content = {
         company: "Reklam ve Tasarım Firması",
         date: "08/2025 – 10/2025",
         bullets: [
-          "Web sitesi içerik ve görsel düzenlemeleri",
-          "WordPress tabanlı içerik güncellemeleri",
-          "Google Ads kampanyalarına operasyonel destek",
-          "SEO uyumlu içerik düzenlemeleri",
-          "CorelDRAW, Illustrator ve AutoCAD ile tasarım çalışmaları",
+          "WordPress içerik yönetimi, görsel düzenleme, temel SEO ve reklam süreçlerine destek; tasarım çalışmaları.",
         ],
       },
       {
@@ -164,10 +157,7 @@ const content = {
         company: "Dijital Medya ve Reklam Firması",
         date: "11/2024 – 12/2024",
         bullets: [
-          "Dijital hizmetlerin müşterilere tanıtılması",
-          "SEO, sosyal medya ve web hizmetleri konusunda müşteri bilgilendirmesi",
-          "Teklif ve müşteri takip süreçlerine destek verilmesi",
-          "Müşteri memnuniyeti ve süreç yönetimine katkı sağlanması",
+          "Dijital hizmetlerin tanıtımı, müşteri bilgilendirmesi ve teklif takibine destek.",
         ],
       },
     ],
@@ -188,32 +178,33 @@ const content = {
     ],
 
     languageText:
-      "İngilizce: Teknik doküman okuyabilme, eğitim içeriklerini takip edebilme ve iş ortamında yazılı iletişim kurabilme.",
+      "İngilizce: B2 – Orta üstü (kendi değerlendirmem).",
 
     contactText:
-      "Grafik tasarım, dijital baskı, içerik yönetimi ve teknik destek odaklı roller için LinkedIn üzerinden iletişime açığım.",
+      "Profesyonel iş birlikleri ve yeni projeler için LinkedIn üzerinden iletişime geçebilirsiniz.",
 
     toggleLabel: "EN",
   },
 
   en: {
-    nav: ["About", "Projects", "Skills", "Experience", "Contact"],
-    badge: "Graphic Design & Digital Operations",
+    nav: ["About", "Projects", "Skills", "Experience", "Contact", "AI"],
+    badge:
+      "Graphic Design & Digital Operations",
     name: "Halit Erdoğan Duman",
     titleLine:
-      "Graphic Design • Digital Printing • WordPress • Basic Web Technologies",
+      "Graphic Design | Technology | Automation",
     heroDesc:
-      "I work in graphic design and digital printing. I also have experience in sales, customer relations and digital content management. Alongside my Computer Programming studies, I am developing my basic web technology skills.",
+      "I work in graphic design and digital printing, focusing on improving workflows with technology. I am also pursuing an associate degree in Computer Programming.",
     ctaSecondary: "LinkedIn",
     ctaTertiary: "GitHub",
 
     quick: {
       location: "Istanbul",
-      openTo:
-        "Open to graphic design, digital operations and technical support roles",
+      openTo: "Open to new projects and professional collaboration",
     },
 
     sections: {
+      ai: { title: "AI & Automation", subtitle: "Applying technology to everyday work" },
       about: { title: "About", subtitle: "Professional profile" },
       highlights: { title: "Highlights", subtitle: "Key strengths" },
       projects: { title: "Projects", subtitle: "Digital and technical works" },
@@ -225,75 +216,77 @@ const content = {
     },
 
     aboutText:
-      "I work on graphic design and print preparation at a company in the construction and stretch ceiling industry. I use CorelDRAW to adapt designs to customer dimensions, edit visuals and prepare artwork for production. My previous experience includes sales, store operations and digital content management. I also experiment with small web applications and workflow automation using AI assistance.",
+      "I am a quick-learning, curious and solution-oriented professional. I combine my experience in graphic design, digital production and operational processes with technology, using AI-assisted solutions and automation to improve workflows and efficiency. I embrace new ideas, take responsibility and value continuous development.",
 
     highlights: [
-      "Experience in sales, customer relations and store operations",
-      "WordPress, content management and basic SEO knowledge",
-      "Basic web technologies and GitHub usage",
-      "Graphic design and print preparation with CorelDRAW",
-      "Adobe Illustrator and basic AutoCAD knowledge",
-      "Problem solving and team coordination in busy environments",
-      "Fast adaptation to new systems and technical processes",
+      "Quick to learn new software and systems",
+      "Independent research and practical learning",
+      "Understanding customer needs and finding practical solutions",
+      "Graphic design and CMYK print preparation",
+      "Improving workflows and reducing repetitive tasks",
+    ],
+
+    aiIntro: "I use AI as a supporting tool for tasks ranging from visual production to technical troubleshooting. I develop applications and macros with AI assistance, test the results and adapt them to my workflows.",
+    aiSkills: [
+      "Image generation, editing and enhancement",
+      "Research and information verification",
+      "Technical troubleshooting and solution development",
+      "AI-assisted application and macro development, testing and editing",
+      "Workflow automation, ideation, data analysis and reporting",
     ],
 
     projects: [
       {
-        title: "Personal Portfolio Website",
-        description:
-          "A responsive portfolio website that presents personal information, links, skills and projects on a single page.",
-        stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-        live: links.portfolio,
-        repo: "https://github.com/erdogndmn/my-portfolio",
-      },
-      {
-        title: "Digital Content & Website Management",
-        description:
-          "Content updates, visual edits, page management and SEO-friendly content editing on WordPress-based websites.",
-        stack: ["WordPress", "SEO", "Content Management"],
+        title: "CorelDRAW Automated Dimensioning Tool",
+        description: "A macro that automatically creates dimension annotations for selected designs. I use it in my daily workflow to reduce manual dimensioning and speed up print preparation.",
+        stack: [
+          "CorelDRAW",
+          "Macro",
+          "AI-assisted development",
+          "In active use",
+        ],
         live: "",
         repo: "",
       },
       {
-        title: "Minecraft Server Config Generator",
-        description:
-          "An interactive web tool that generates customizable server.properties files for Minecraft servers.",
-        stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-        live: "https://minecraft-server-config-generator.vercel.app",
-        repo: "https://github.com/erdogndmn/minecraft-server-config-generator",
+        title: "CorelDRAW Automated Labeling Tool",
+        description: "A macro that simplifies adding job names and dimensions to designs. I use it to reduce repetitive labeling and keep production files organized.",
+        stack: [
+          "CorelDRAW",
+          "Macro",
+          "AI-assisted development",
+          "In active use",
+        ],
+        live: "",
+        repo: "",
       },
     ],
 
     skills: {
       professional: [
-        "Graphic Design",
-        "Print Preparation",
-        "CMYK Printing Workflows",
-        "Customer Relations",
-        "Sales Operations",
-        "Stock & Product Tracking",
-        "Problem Solving",
-        "Teamwork",
-        "Operational Process Tracking",
-        "Fast Adaptation",
+        "Graphic design and digital printing",
+        "CMYK print preparation",
+        "Operational and order tracking",
+        "Production coordination",
+        "Customer approvals and file management",
+        "Technical problem solving",
+        "Workflow improvement",
       ],
-      web: [
-        "HTML and CSS (basic)",
-        "JavaScript (learning)",
-        "React / Next.js (project-level, AI-assisted)",
-        "TypeScript (learning)",
-        "WordPress",
-        "Basic SEO",
+      advanced: [
+        "CorelDRAW",
       ],
-      tools: [
+      intermediate: [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
         "Microsoft Excel",
         "Microsoft Word",
+        "Visual Studio Code",
+      ],
+      basic: [
+        "AutoCAD",
         "Microsoft PowerPoint",
-        "CorelDRAW",
-        "Adobe Illustrator",
-        "Basic AutoCAD",
-        "Git",
-        "GitHub",
+        "WordPress",
+        "Git / GitHub",
       ],
     },
 
@@ -303,10 +296,11 @@ const content = {
         company: "Construction & Stretch Ceiling Company",
         date: "09/2026 – Present",
         bullets: [
-          "Preparing stretch ceiling, wallpaper and print artwork using CorelDRAW",
-          "Adapting designs and visuals to customer dimensions",
-          "Vector drawing, logo editing and print preparation",
-          "Preparing files for CMYK printing workflows",
+          "Preparing stretch ceiling, wallpaper and other digital print artwork to the required dimensions in CorelDRAW",
+          "Vector drawing, image enhancement, CMYK print preparation and prepress technical checks",
+          "Order tracking, customer approvals and coordination with the production team",
+          "File and archive management; supporting computer and software troubleshooting",
+          "Developing and using AI-assisted image enhancement workflows and CorelDRAW automation for daily tasks",
         ],
       },
       {
@@ -314,11 +308,7 @@ const content = {
         company: "Retail Supermarket Chain",
         date: "01/2026 – 05/2026",
         bullets: [
-          "Actively supported customer relations and sales processes",
-          "Handled product placement and stock organization",
-          "Used cashier systems and payment processes",
-          "Supported daily store operations",
-          "Provided customer satisfaction-oriented service",
+          "Customer relations, sales, checkout operations and stock organization.",
         ],
       },
       {
@@ -326,11 +316,7 @@ const content = {
         company: "Food & Beverage Business",
         date: "12/2025 – 01/2026",
         bullets: [
-          "Managed daily store operations",
-          "Used POS and payment systems",
-          "Tracked stock and products",
-          "Ensured customer satisfaction",
-          "Supported team coordination",
+          "Daily store operations, cash and POS systems, stock tracking and team coordination.",
         ],
       },
       {
@@ -338,11 +324,7 @@ const content = {
         company: "Advertising & Design Company",
         date: "08/2025 – 10/2025",
         bullets: [
-          "Updated website content and visuals",
-          "Managed WordPress-based content updates",
-          "Provided operational support for Google Ads campaigns",
-          "Edited SEO-friendly content",
-          "Created visual works using CorelDRAW, Illustrator and AutoCAD",
+          "WordPress content management, visual edits, basic SEO, advertising support and design work.",
         ],
       },
       {
@@ -350,10 +332,7 @@ const content = {
         company: "Digital Media & Advertising Company",
         date: "11/2024 – 12/2024",
         bullets: [
-          "Presented digital services to customers",
-          "Informed customers about SEO, social media and web services",
-          "Supported offer and customer follow-up processes",
-          "Contributed to customer satisfaction and process management",
+          "Presenting digital services, informing customers and supporting quotation follow-up.",
         ],
       },
     ],
@@ -374,10 +353,10 @@ const content = {
     ],
 
     languageText:
-      "English: Able to read technical documents, follow educational content and communicate in writing in business contexts.",
+      "English: B2 – Upper-intermediate (self-assessed).",
 
     contactText:
-      "Open to roles focused on graphic design, digital printing, content management and technical support. Feel free to connect on LinkedIn.",
+      "Connect with me on LinkedIn for professional collaboration and new projects.",
 
     toggleLabel: "TR",
   },
@@ -457,6 +436,7 @@ export default function Page() {
               ["about", c.nav[0]],
               ["projects", c.nav[1]],
               ["skills", c.nav[2]],
+              ["ai", c.nav[5]],
               ["experience", c.nav[3]],
               ["contact", c.nav[4]],
             ].map(([id, label]) => (
@@ -554,7 +534,7 @@ export default function Page() {
               title={c.sections.projects.title}
               subtitle={c.sections.projects.subtitle}
             >
-              <div className="grid gap-4 md:grid-cols-3">
+              <div className="grid gap-4 md:grid-cols-2">
                 {c.projects.map((p) => (
                   <div
                     key={p.title}
@@ -577,29 +557,7 @@ export default function Page() {
                       ))}
                     </div>
 
-                    <div className="mt-4 flex flex-wrap gap-3 text-sm">
-                      {p.live ? (
-                        <a
-                          className="text-zinc-200 underline transition hover:text-zinc-50"
-                          href={p.live}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          Live
-                        </a>
-                      ) : null}
 
-                      {p.repo ? (
-                        <a
-                          className="text-zinc-200 underline transition hover:text-zinc-50"
-                          href={p.repo}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          GitHub
-                        </a>
-                      ) : null}
-                    </div>
                   </div>
                 ))}
               </div>
@@ -623,24 +581,35 @@ export default function Page() {
                 </div>
               </div>
 
-              <div>
-                <SectionTitle>Web & Digital</SectionTitle>
-                <div className="flex flex-wrap gap-2">
-                  {c.skills.web.map((s) => (
-                    <Chip key={s}>{s}</Chip>
-                  ))}
+              {([
+                [lang === "tr" ? "İleri seviye" : "Advanced", c.skills.advanced],
+                [lang === "tr" ? "Orta seviye" : "Intermediate", c.skills.intermediate],
+                [lang === "tr" ? "Temel seviye" : "Basic", c.skills.basic],
+              ] as const).map(([label, items]) => (
+                <div key={label}>
+                  <SectionTitle>{label}</SectionTitle>
+                  <div className="flex flex-wrap gap-2">
+                    {items.map((item) => <Chip key={item}>{item}</Chip>)}
+                  </div>
                 </div>
-              </div>
-
-              <div>
-                <SectionTitle>Tools</SectionTitle>
-                <div className="flex flex-wrap gap-2">
-                  {c.skills.tools.map((s) => (
-                    <Chip key={s}>{s}</Chip>
-                  ))}
-                </div>
-              </div>
+              ))}
             </div>
+          </Card>
+
+          <Card
+            id="ai"
+            title={c.sections.ai.title}
+            subtitle={c.sections.ai.subtitle}
+          >
+            <p className="leading-relaxed">{c.aiIntro}</p>
+            <ul className="mt-4 space-y-2">
+              {c.aiSkills.map((item) => (
+                <li key={item} className="flex gap-2 text-sm">
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </Card>
 
           <Card
@@ -671,10 +640,10 @@ export default function Page() {
               subtitle={c.sections.experience.subtitle}
             >
               <div className="grid gap-4 md:grid-cols-2">
-                {c.experience.map((e) => (
+                {c.experience.map((e, index) => (
                   <div
                     key={e.role + e.company}
-                    className="rounded-2xl border border-zinc-800 bg-zinc-950/40 p-5"
+                    className={`rounded-2xl border border-zinc-800 bg-zinc-950/40 p-5 ${index === 0 ? "md:col-span-2" : ""}`}
                   >
                     <p className="font-semibold text-zinc-100">{e.role}</p>
                     <p className="text-sm text-zinc-400">

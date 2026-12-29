@@ -7,9 +7,9 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Halit Erdoğan Duman | Junior Web Developer",
+  title: "Halit Erdoğan Duman | Grafik Tasarım, Teknoloji ve Otomasyon",
   description:
-    "Junior web developer portfolio built with Next.js and Tailwind CSS.",
+    "Halit Erdoğan Duman — Grafik tasarım, dijital üretim, teknoloji ve yapay zekâ destekli iş süreçleri otomasyonu.",
 };
 
 export default function RootLayout({
