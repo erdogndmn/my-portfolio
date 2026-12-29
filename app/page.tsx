@@ -13,8 +13,6 @@ const links = {
 const content = {
   tr: {
     nav: ["Hakkımda", "Projeler", "Yetenekler", "Deneyim", "İletişim", "Yapay Zekâ"],
-    badge:
-      "Grafik Tasarım ve Dijital Süreçler",
     name: "Halit Erdoğan Duman",
     titleLine:
       "Grafik Tasarım | Teknoloji | Otomasyon",
@@ -44,11 +42,10 @@ const content = {
       "Hızlı öğrenen, araştırmacı ve çözüm odaklı bir profesyonelim. Grafik tasarım, dijital üretim ve operasyonel süreçlerde edindiğim deneyimi teknolojiyle birleştirerek, yapay zekâ ve otomasyon destekli çözümlerle iş süreçlerini iyileştiriyor ve verimliliği artırıyorum. Yeniliklere açık, sorumluluk alan ve sürekli gelişimi benimseyen bir çalışma anlayışına sahibim.",
 
     highlights: [
-      "Yeni programları ve sistemleri hızlı öğrenme",
-      "Araştırarak ve uygulayarak öğrenme",
+      "Yeni programları araştırarak ve uygulayarak hızlı öğrenme",
       "Müşteri ihtiyaçlarını anlama ve pratik çözümler geliştirme",
       "Grafik tasarım ve CMYK baskıya hazırlık",
-      "İş akışlarını iyileştirme ve tekrarlanan işlemleri azaltma",
+      "Yapay zekâ destekli otomasyonlarla iş akışlarını iyileştirme",
     ],
 
     aiIntro: "Yapay zekâyı görsel üretimden teknik sorun çözmeye kadar çeşitli işlerde destek aracı olarak kullanıyorum. Uygulama ve makro çalışmalarında yapay zekâ desteğiyle ilerliyor, sonuçları test edip iş akışlarıma uyarlıyorum.",
@@ -188,8 +185,6 @@ const content = {
 
   en: {
     nav: ["About", "Projects", "Skills", "Experience", "Contact", "AI"],
-    badge:
-      "Graphic Design & Digital Operations",
     name: "Halit Erdoğan Duman",
     titleLine:
       "Graphic Design | Technology | Automation",
@@ -219,11 +214,10 @@ const content = {
       "I am a quick-learning, curious and solution-oriented professional. I combine my experience in graphic design, digital production and operational processes with technology, using AI-assisted solutions and automation to improve workflows and efficiency. I embrace new ideas, take responsibility and value continuous development.",
 
     highlights: [
-      "Quick to learn new software and systems",
-      "Independent research and practical learning",
+      "Quickly learning new software and systems through research and practice",
       "Understanding customer needs and finding practical solutions",
       "Graphic design and CMYK print preparation",
-      "Improving workflows and reducing repetitive tasks",
+      "Improving workflows with AI-assisted automation",
     ],
 
     aiIntro: "I use AI as a supporting tool for tasks ranging from visual production to technical troubleshooting. I develop applications and macros with AI assistance, test the results and adapt them to my workflows.",
@@ -462,16 +456,11 @@ export default function Page() {
 
       <div id="top" className="mx-auto max-w-5xl px-6 py-16 sm:py-20">
         <section className="space-y-5">
-          <div className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/40 px-4 py-2 text-sm text-zinc-200">
-            <span className="h-2 w-2 rounded-full bg-emerald-400" />
-            {c.badge}
-          </div>
-
           <h1 className="max-w-3xl text-4xl font-semibold tracking-tight sm:text-6xl">
             {c.name}
           </h1>
 
-          <p className="max-w-3xl text-sm text-zinc-300 sm:text-base">
+          <p className="max-w-3xl text-base font-medium tracking-tight text-zinc-100 sm:text-xl">
             {c.titleLine}
           </p>
 
@@ -511,7 +500,7 @@ export default function Page() {
             title={c.sections.about.title}
             subtitle={c.sections.about.subtitle}
           >
-            <p className="leading-relaxed">{c.aboutText}</p>
+            <p className="leading-8">{c.aboutText}</p>
           </Card>
 
           <Card
@@ -520,8 +509,8 @@ export default function Page() {
           >
             <ul className="space-y-2">
               {c.highlights.map((item) => (
-                <li key={item} className="flex gap-2 text-sm">
-                  <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                <li key={item} className="flex gap-2 text-sm leading-relaxed">
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
                   <span>{item}</span>
                 </li>
               ))}
