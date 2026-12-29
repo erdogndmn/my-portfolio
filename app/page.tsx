@@ -5,32 +5,26 @@ import React from "react";
 type Lang = "tr" | "en";
 
 const links = {
-  mail: "erdogand159@gmail.com",
-  phone: "+90 545 286 50 78",
   github: "https://github.com/erdogndmn",
   linkedin: "https://www.linkedin.com/in/halit-erdogan-duman/",
   portfolio: "https://my-portfolio-ebon-three-67.vercel.app",
-  cv: "/cv.pdf",
 } as const;
 
 const content = {
   tr: {
     nav: ["Hakkımda", "Projeler", "Yetenekler", "Deneyim", "İletişim"],
-    badge: "Teknoloji ve Dijital Süreçler",
+    badge: "Grafik Tasarım ve Dijital Süreçler",
     name: "Halit Erdoğan Duman",
     titleLine:
-      "Digital Operations • WordPress • Customer Relations • Web Technologies",
+      "Grafik Tasarım • Dijital Baskı • WordPress • Temel Web Teknolojileri",
     heroDesc:
-      "Satış, müşteri ilişkileri, mağaza operasyonları, dijital içerik yönetimi ve temel web teknolojileri alanlarında deneyim sahibiyim. Yeni sistemleri hızlı öğrenen, çözüm odaklı ve teknolojiye yatkın bir aday olarak operasyonel ve teknik süreçlere katkı sağlamayı hedefliyorum.",
-    ctaPrimary: "CV’yi İndir",
+      "Grafik tasarım ve dijital baskı alanında çalışıyorum. Satış, müşteri ilişkileri ve dijital içerik yönetimi deneyimim de bulunuyor. Bilgisayar Programcılığı eğitimime devam ederken temel web teknolojileri üzerine kendimi geliştiriyorum.",
     ctaSecondary: "LinkedIn",
     ctaTertiary: "GitHub",
 
     quick: {
-      location: "İstanbul / Kartal",
-      openTo: "Operasyon, dijital süreçler, WordPress ve teknik destek rollerine açık",
-      phone: links.phone,
-      mail: links.mail,
+      location: "İstanbul",
+      openTo: "Grafik tasarım, dijital süreçler ve teknik destek rollerine açık",
     },
 
     sections: {
@@ -45,13 +39,14 @@ const content = {
     },
 
     aboutText:
-      "Teknolojiye yatkın, hızlı öğrenen ve farklı sektörlerde çalışma deneyimi edinmiş bir adayım. Satış, müşteri ilişkileri, mağaza operasyonları, dijital içerik yönetimi ve temel web teknolojileri alanlarında deneyim sahibiyim. Yoğun çalışma ortamlarında sorumluluk alabilen, ekip çalışmasına uyumlu ve çözüm odaklı bir çalışma anlayışına sahibim.",
+      "İnşaat ve gergi tavan sektöründe faaliyet gösteren bir firmada grafik tasarım ve baskıya hazırlık işleriyle ilgileniyorum. CorelDRAW ile müşteri ölçülerine uygun tasarımlar hazırlıyor, görselleri düzenliyor ve üretime uygun hale getiriyorum. Daha önce satış, mağaza operasyonları ve dijital içerik yönetimi alanlarında çalıştım. Yapay zekâ desteğiyle küçük web uygulamaları ve iş süreçlerini kolaylaştırabilecek otomasyonlar üzerinde denemeler yapıyorum.",
 
     highlights: [
       "Satış, müşteri ilişkileri ve mağaza operasyonları deneyimi",
       "WordPress, içerik yönetimi ve temel SEO bilgisi",
-      "HTML, CSS, JavaScript, Git ve GitHub kullanımı",
-      "CorelDRAW, Adobe Illustrator ve temel AutoCAD bilgisi",
+      "Temel web teknolojileri ve GitHub kullanımı",
+      "CorelDRAW ile grafik tasarım ve baskıya hazırlık",
+      "Adobe Illustrator ve temel AutoCAD bilgisi",
       "Yoğun tempoda problem çözme ve ekip koordinasyonu",
       "Yeni sistemlere ve teknik süreçlere hızlı adaptasyon",
     ],
@@ -85,6 +80,9 @@ const content = {
 
     skills: {
       professional: [
+        "Grafik Tasarım",
+        "Baskıya Hazırlık",
+        "CMYK Baskı Süreçleri",
         "Müşteri İlişkileri",
         "Satış Operasyonları",
         "Stok ve Ürün Takibi",
@@ -94,13 +92,10 @@ const content = {
         "Hızlı Adaptasyon",
       ],
       web: [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Responsive Design",
+        "HTML ve CSS (temel)",
+        "JavaScript (öğrenme aşamasında)",
+        "React / Next.js (proje düzeyinde, AI destekli)",
+        "TypeScript (öğrenme aşamasında)",
         "WordPress",
         "Temel SEO",
       ],
@@ -118,8 +113,19 @@ const content = {
 
     experience: [
       {
+        role: "Grafik Tasarımcı",
+        company: "İnşaat ve Gergi Tavan Firması",
+        date: "09/2026 – Devam Ediyor",
+        bullets: [
+          "CorelDRAW ile gergi tavan, duvar kâğıdı ve baskı görsellerinin hazırlanması",
+          "Müşteri ölçülerine göre tasarım ve görsel düzenlemeleri",
+          "Vektörel çizim, logo düzenleme ve baskıya hazırlık",
+          "CMYK baskı süreçlerine uygun dosyaların hazırlanması",
+        ],
+      },
+      {
         role: "Satış Danışmanı",
-        company: "Migros",
+        company: "Perakende Market Zinciri",
         date: "01/2026 – 05/2026",
         bullets: [
           "Müşteri ilişkileri ve satış süreçlerinde aktif görev alma",
@@ -131,7 +137,7 @@ const content = {
       },
       {
         role: "Mağaza Sorumlusu & Kasiyer",
-        company: "Ziyafe Kayseri Mutfağı",
+        company: "Yiyecek ve İçecek İşletmesi",
         date: "12/2025 – 01/2026",
         bullets: [
           "Günlük mağaza operasyonlarının yönetimi",
@@ -143,7 +149,7 @@ const content = {
       },
       {
         role: "Tasarım ve Üretim Elemanı",
-        company: "Multi Reklam",
+        company: "Reklam ve Tasarım Firması",
         date: "08/2025 – 10/2025",
         bullets: [
           "Web sitesi içerik ve görsel düzenlemeleri",
@@ -155,7 +161,7 @@ const content = {
       },
       {
         role: "Kurumsal Satış Temsilcisi",
-        company: "Karakaş Medya",
+        company: "Dijital Medya ve Reklam Firması",
         date: "11/2024 – 12/2024",
         bullets: [
           "Dijital hizmetlerin müşterilere tanıtılması",
@@ -185,29 +191,26 @@ const content = {
       "İngilizce: Teknik doküman okuyabilme, eğitim içeriklerini takip edebilme ve iş ortamında yazılı iletişim kurabilme.",
 
     contactText:
-      "Operasyon, müşteri ilişkileri, dijital süreçler, WordPress, teknik destek ve web teknolojileri odaklı roller için iletişime açığım.",
+      "Grafik tasarım, dijital baskı, içerik yönetimi ve teknik destek odaklı roller için LinkedIn üzerinden iletişime açığım.",
 
     toggleLabel: "EN",
   },
 
   en: {
     nav: ["About", "Projects", "Skills", "Experience", "Contact"],
-    badge: "Technology & Digital Operations",
+    badge: "Graphic Design & Digital Operations",
     name: "Halit Erdoğan Duman",
     titleLine:
-      "Digital Operations • WordPress • Customer Relations • Web Technologies",
+      "Graphic Design • Digital Printing • WordPress • Basic Web Technologies",
     heroDesc:
-      "I have experience in sales, customer relations, store operations, digital content management and basic web technologies. As a fast-learning, solution-oriented and technology-driven candidate, I aim to contribute to operational and technical processes.",
-    ctaPrimary: "Download CV",
+      "I work in graphic design and digital printing. I also have experience in sales, customer relations and digital content management. Alongside my Computer Programming studies, I am developing my basic web technology skills.",
     ctaSecondary: "LinkedIn",
     ctaTertiary: "GitHub",
 
     quick: {
-      location: "Istanbul / Kartal",
+      location: "Istanbul",
       openTo:
-        "Open to operations, digital processes, WordPress and technical support roles",
-      phone: links.phone,
-      mail: links.mail,
+        "Open to graphic design, digital operations and technical support roles",
     },
 
     sections: {
@@ -222,13 +225,14 @@ const content = {
     },
 
     aboutText:
-      "I am a technology-oriented and fast-learning candidate with work experience across different sectors. I have experience in sales, customer relations, store operations, digital content management and basic web technologies. I can take responsibility in busy work environments, adapt quickly to new systems and contribute with a solution-focused approach.",
+      "I work on graphic design and print preparation at a company in the construction and stretch ceiling industry. I use CorelDRAW to adapt designs to customer dimensions, edit visuals and prepare artwork for production. My previous experience includes sales, store operations and digital content management. I also experiment with small web applications and workflow automation using AI assistance.",
 
     highlights: [
       "Experience in sales, customer relations and store operations",
       "WordPress, content management and basic SEO knowledge",
-      "HTML, CSS, JavaScript, Git and GitHub usage",
-      "CorelDRAW, Adobe Illustrator and basic AutoCAD knowledge",
+      "Basic web technologies and GitHub usage",
+      "Graphic design and print preparation with CorelDRAW",
+      "Adobe Illustrator and basic AutoCAD knowledge",
       "Problem solving and team coordination in busy environments",
       "Fast adaptation to new systems and technical processes",
     ],
@@ -262,6 +266,9 @@ const content = {
 
     skills: {
       professional: [
+        "Graphic Design",
+        "Print Preparation",
+        "CMYK Printing Workflows",
         "Customer Relations",
         "Sales Operations",
         "Stock & Product Tracking",
@@ -271,13 +278,10 @@ const content = {
         "Fast Adaptation",
       ],
       web: [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Responsive Design",
+        "HTML and CSS (basic)",
+        "JavaScript (learning)",
+        "React / Next.js (project-level, AI-assisted)",
+        "TypeScript (learning)",
         "WordPress",
         "Basic SEO",
       ],
@@ -295,8 +299,19 @@ const content = {
 
     experience: [
       {
+        role: "Graphic Designer",
+        company: "Construction & Stretch Ceiling Company",
+        date: "09/2026 – Present",
+        bullets: [
+          "Preparing stretch ceiling, wallpaper and print artwork using CorelDRAW",
+          "Adapting designs and visuals to customer dimensions",
+          "Vector drawing, logo editing and print preparation",
+          "Preparing files for CMYK printing workflows",
+        ],
+      },
+      {
         role: "Sales Assistant",
-        company: "Migros",
+        company: "Retail Supermarket Chain",
         date: "01/2026 – 05/2026",
         bullets: [
           "Actively supported customer relations and sales processes",
@@ -308,7 +323,7 @@ const content = {
       },
       {
         role: "Store Supervisor & Cashier",
-        company: "Ziyafe Kayseri Mutfağı",
+        company: "Food & Beverage Business",
         date: "12/2025 – 01/2026",
         bullets: [
           "Managed daily store operations",
@@ -320,7 +335,7 @@ const content = {
       },
       {
         role: "Design & Production Assistant",
-        company: "Multi Reklam",
+        company: "Advertising & Design Company",
         date: "08/2025 – 10/2025",
         bullets: [
           "Updated website content and visuals",
@@ -332,7 +347,7 @@ const content = {
       },
       {
         role: "Corporate Sales Representative",
-        company: "Karakaş Medya",
+        company: "Digital Media & Advertising Company",
         date: "11/2024 – 12/2024",
         bullets: [
           "Presented digital services to customers",
@@ -362,7 +377,7 @@ const content = {
       "English: Able to read technical documents, follow educational content and communicate in writing in business contexts.",
 
     contactText:
-      "Open to roles focused on operations, customer relations, digital processes, WordPress, technical support and web technologies.",
+      "Open to roles focused on graphic design, digital printing, content management and technical support. Feel free to connect on LinkedIn.",
 
     toggleLabel: "TR",
   },
@@ -486,18 +501,10 @@ export default function Page() {
 
           <div className="flex flex-wrap gap-3">
             <a
-              href={links.cv}
-              download="Halit-Erdogan-Duman-CV.pdf"
-              className="rounded-2xl bg-white px-5 py-3 text-sm font-medium text-zinc-950 transition hover:opacity-90"
-            >
-              {c.ctaPrimary}
-            </a>
-
-            <a
               href={links.linkedin}
               target="_blank"
               rel="noreferrer"
-              className="rounded-2xl border border-zinc-800 bg-zinc-900/30 px-5 py-3 text-sm font-medium text-zinc-100 transition hover:bg-zinc-900/60"
+              className="rounded-2xl bg-white px-5 py-3 text-sm font-medium text-zinc-950 transition hover:opacity-90"
             >
               {c.ctaSecondary}
             </a>
@@ -515,8 +522,6 @@ export default function Page() {
           <div className="flex flex-wrap gap-2 pt-2">
             <Chip>{c.quick.location}</Chip>
             <Chip>{c.quick.openTo}</Chip>
-            <Chip>{c.quick.phone}</Chip>
-            <Chip>{c.quick.mail}</Chip>
           </div>
         </section>
 
@@ -697,20 +702,6 @@ export default function Page() {
 
               <div className="mt-4 flex flex-wrap gap-3">
                 <a
-                  href={`mailto:${links.mail}`}
-                  className="rounded-2xl border border-zinc-800 bg-zinc-900/30 px-5 py-3 text-sm font-medium text-zinc-100 transition hover:bg-zinc-900/60"
-                >
-                  Email
-                </a>
-
-                <a
-                  href={`tel:${links.phone.replaceAll(" ", "")}`}
-                  className="rounded-2xl border border-zinc-800 bg-zinc-900/30 px-5 py-3 text-sm font-medium text-zinc-100 transition hover:bg-zinc-900/60"
-                >
-                  Phone
-                </a>
-
-                <a
                   href={links.linkedin}
                   target="_blank"
                   rel="noreferrer"
@@ -733,8 +724,7 @@ export default function Page() {
         </section>
 
         <footer className="mt-16 text-sm text-zinc-500">
-          © {new Date().getFullYear()} {c.name} — Designed & Developed by Halit
-          Erdoğan Duman
+          © {new Date().getFullYear()} {c.name}
         </footer>
       </div>
     </main>
