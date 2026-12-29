@@ -20,6 +20,7 @@ const content = {
       "Grafik tasarım ve dijital baskı alanında çalışıyor, iş süreçlerini teknolojiyle geliştirmeye odaklanıyorum. Bilgisayar Programcılığı eğitimime devam ediyorum.",
     ctaSecondary: "LinkedIn",
     ctaTertiary: "GitHub",
+    ctaCv: "CV İndir",
 
     quick: {
       location: "İstanbul",
@@ -192,6 +193,7 @@ const content = {
       "I work in graphic design and digital printing, focusing on improving workflows with technology. I am also pursuing an associate degree in Computer Programming.",
     ctaSecondary: "LinkedIn",
     ctaTertiary: "GitHub",
+    ctaCv: "Download CV (TR)",
 
     quick: {
       location: "Istanbul",
@@ -485,6 +487,14 @@ export default function Page() {
               className="rounded-2xl border border-zinc-800 bg-zinc-900/30 px-5 py-3 text-sm font-medium text-zinc-100 transition hover:bg-zinc-900/60"
             >
               {c.ctaTertiary}
+            </a>
+
+            <a
+              href="/cv.pdf"
+              download="Halit_Erdogan_Duman_CV.pdf"
+              className="rounded-2xl border border-zinc-800 bg-zinc-900/30 px-5 py-3 text-sm font-medium text-zinc-100 transition hover:bg-zinc-900/60"
+            >
+              {c.ctaCv}
             </a>
           </div>
 
